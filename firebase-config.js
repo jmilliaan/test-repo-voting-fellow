@@ -5,13 +5,21 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/fireba
 import { getDatabase } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  databaseURL: "https://YOUR_PROJECT_ID-default-rtdb.firebaseio.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID",
+
+  apiKey: "AIzaSyCaCflANca8iosz--JkKXBeYHkyULku-_M",
+
+  authDomain: "test-repo-fellow.firebaseapp.com",
+
+  databaseURL: "https://test-repo-fellow-default-rtdb.firebaseio.com",
+
+  projectId: "test-repo-fellow",
+
+  storageBucket: "test-repo-fellow.firebasestorage.app",
+
+  messagingSenderId: "252355099927",
+
+  appId: "1:252355099927:web:6ec23ec1874905d4bacb52"
+
 };
 
 const app = initializeApp(firebaseConfig);
