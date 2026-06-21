@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Organizer Console — Role Voting</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Organizer Console</h1>
+  <p class="muted">Create a session, set up names, and run each round.</p>
+
+  <div id="session-setup" class="card">
+    <h2>Session</h2>
+    <button id="btn-create">Create New Session</button>
+    <div class="muted center">— or —</div>
+    <input type="text" id="join-code" placeholder="Enter existing session code" />
+    <button id="btn-join" class="secondary">Load Session</button>
+  </div>
+
+  <div id="app" style="display:none"></div>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>
